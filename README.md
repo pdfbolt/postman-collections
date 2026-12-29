@@ -12,7 +12,7 @@ Forking copies the collection and its `PDFBolt` environment into your own Postma
 
 ## Setup
 
-1. **Get your API key.** Find it on the API Keys page in your [PDFBolt dashboard](https://app.pdfbolt.com/register). The free plan includes 100 document conversions per month.
+1. **Get your API key.** Find it on the API Keys page in your [PDFBolt dashboard](https://app.pdfbolt.com/register?utm_source=postman-github). The free plan includes 50 document conversions per month.
 2. **Set the `API_KEY` environment variable** in the forked `PDFBolt` environment. Requests send it as the `API-KEY` header.
 3. **(Optional) Set `webhook_url` and `customS3_url`** to test async conversions or uploads to your own S3 bucket. Both are available on paid plans.
 
